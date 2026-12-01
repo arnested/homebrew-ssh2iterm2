@@ -5,20 +5,20 @@
 class Ssh2iterm2 < Formula
   desc "Create iTerm2 dynamic profile from SSH config"
   homepage "https://github.com/arnested/ssh2iterm2"
-  version "1.1.181"
+  version "1.1.182"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/arnested/ssh2iterm2/releases/download/v1.1.181/ssh2iterm2_1.1.181_darwin_amd64.tar.gz"
-    sha256 "56c3688245246e15f5308eabb3373bf8c726aaeb43171b978e29bf954ae53551"
+    url "https://github.com/arnested/ssh2iterm2/releases/download/v1.1.182/ssh2iterm2_1.1.182_darwin_amd64.tar.gz"
+    sha256 "2694e0989add12a47a4014e96d97110ffdc521c2d81254cd951db1701271dbca"
 
     define_method(:install) do
       bin.install "ssh2iterm2"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/arnested/ssh2iterm2/releases/download/v1.1.181/ssh2iterm2_1.1.181_darwin_arm64.tar.gz"
-    sha256 "99cf6793304fbc545b0ef557086d4955f1c556a9607703e1921d797475a00a79"
+    url "https://github.com/arnested/ssh2iterm2/releases/download/v1.1.182/ssh2iterm2_1.1.182_darwin_arm64.tar.gz"
+    sha256 "cf398bcc9767c4dcdbd6c71451073f6233e9158888fafbff1c5bbec1e6cd7442"
 
     define_method(:install) do
       bin.install "ssh2iterm2"
